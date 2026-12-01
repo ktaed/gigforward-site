@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — GigForward Driver</title>
+  <meta name="description" content="Privacy Policy for GigForward Driver" />
+  <style>
+    :root {
+      --fg: #1a1a1a;
+      --muted: #555;
+      --line: #e5e5e5;
+      --bg: #fafafa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--fg);
+      background: var(--bg);
+      line-height: 1.55;
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+      background: #fff;
+      border-left: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+      min-height: 100vh;
+    }
+    h1 { font-size: 1.75rem; margin: 0 0 0.35rem; }
+    h2 { font-size: 1.25rem; margin: 2rem 0 0.75rem; }
+    h3 { font-size: 1.05rem; margin: 1.35rem 0 0.5rem; }
+    p, li { font-size: 1rem; }
+    .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.5rem; }
+    .note {
+      font-size: 0.9rem;
+      color: var(--muted);
+      border: 1px solid var(--line);
+      padding: 0.75rem 1rem;
+      margin: 1rem 0 1.5rem;
+      background: #f7f7f7;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      margin: 0.75rem 0 1rem;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 0.5rem 0.6rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #f3f3f3; }
+    a { color: #0b57d0; }
+    ul { padding-left: 1.25rem; }
+    hr { border: none; border-top: 1px solid var(--line); margin: 1.75rem 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta"><strong>GigForward Driver</strong><br />Last Updated: December 1, 2026</p>
+    <p class="note">
+      Draft for Play / site hosting. Replace bracketed legal fields before treating this as final.
+      This is not legal advice.
+    </p>
+
+    <p>
+      This Privacy Policy (“Policy”) describes how <strong>[LEGAL ENTITY NAME]</strong>
+      (“we,” “us,” or “our”) collects, uses, and discloses information in connection with the
+      <strong>GigForward Driver</strong> mobile application and related sites or pages that link
+      to this Policy (collectively, the “Services”).
+    </p>
+    <p>
+      GigForward Driver is a <strong>companion driver tool</strong>. It works beside apps you already
+      use (such as Uber Driver and Lyft Driver). It is <strong>not</strong> a rideshare marketplace
+      and <strong>not</strong> an accessibility product for people with disabilities.
+    </p>
+    <p>
+      By using the Services, you acknowledge this Policy. If you do not agree, do not use the Services.
+    </p>
+
+    <hr />
+
+    <h2>1. Information We Collect</h2>
+
+    <h3>A. Information processed on your device (current MVP)</h3>
+    <p>When you enable the features below, GigForward processes information <strong>on your device</strong> to provide guidance:</p>
+    <ul>
+      <li><strong>Notification content.</strong> If you grant notification access, we read text from supported driver-app notifications (for example fare, time, distance, and pickup/dropoff place strings that appear in the notification) to score offers (such as estimated $/hr) and show TAKE/SKIP-style guidance. We do not use this to create a GigForward account profile on our servers in the current MVP.</li>
+      <li><strong>App settings and session state.</strong> Preferences you set (floors, distance limits, session toggles, and similar), last-destination hints used for scoring, and local counters/statistics.</li>
+      <li><strong>Diagnostic logs.</strong> Optional verbose / Alpha logs and filter analytics files stored in the app’s private storage. These may include offer-related strings and settings. They remain on your device unless <strong>you</strong> export or share them (for example via the system share sheet).</li>
+      <li><strong>Installed-app checks.</strong> Limited package visibility used to detect whether supported driver apps are installed so the Services can function.</li>
+    </ul>
+
+    <h3>B. Information sent off-device (current free / ad-supported MVP)</h3>
+    <ul>
+      <li><strong>Advertising (AdMob) and consent (UMP).</strong> The free tier of the Services may show ads through Google AdMob and may present a consent form (UMP) where required. Google and its partners may collect device and advertising identifiers, IP address, and interaction data related to ads, subject to Google’s advertising / user-messaging policies and your consent choices.</li>
+      <li><strong>Google Maps / Places / Routes (limited or off on free).</strong> Basic scoring on the free tier relies primarily on <strong>notification text</strong> (for example stated minutes/miles). Full <strong>Google Maps–based offer filtering</strong> (deadhead / route distance and related gates) is part of <strong>GigForward Pro</strong> (see §1.E). If Maps is enabled for your tier, <strong>addresses or place queries used for scoring or navigation assist</strong> may be sent to <strong>Google</strong>. Google’s use of that data is governed by Google’s privacy terms for those APIs.</li>
+      <li><strong>Approximate or precise location (optional).</strong> If you grant location permission, the device may use location to support distance-related features. Location is not required for basic notification-only scoring.</li>
+    </ul>
+
+    <h3>C. Information we do not collect in the current free MVP (until Pro / accounts ship)</h3>
+    <p>Unless we update this Policy or you subscribe to a paid tier that enables the feature:</p>
+    <ul>
+      <li>Require a GigForward login, email, or password (Play purchase identity is handled by Google)</li>
+      <li>Store your full payment card numbers (Play Billing processes payment; we may receive purchase/entitlement tokens, order ids, and subscription status—not your full PAN)</li>
+      <li>Operate a GigForward cloud backend that stores your offer history by default</li>
+      <li>Use Accessibility services to read your screen or tap other apps</li>
+      <li>Use a floating overlay (“draw over other apps”) or Android Auto in the shipped free MVP</li>
+    </ul>
+
+    <h3>D. Planned / future features (disclosed in advance)</h3>
+    <p>We may expand the Services. When we do, we will update this Policy (and in-app disclosures where required) before or when those features ship. Planned directions include:</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Future feature</th>
+          <th>Additional data / permissions (typical)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>GigForward Pro (subscription)</strong></td>
+          <td>Play Billing entitlement; Google Maps Routes/Places for offer filtering (pickup/dropoff/deadhead); optional location; see §1.E</td>
+        </tr>
+        <tr>
+          <td>Floating overlay HUD</td>
+          <td>Display-over-other-apps permission; same offer guidance shown over other apps</td>
+        </tr>
+        <tr>
+          <td>Android Auto glance / remote</td>
+          <td>Car App templates; status and offer summary on the head unit; still rule-based guidance</td>
+        </tr>
+        <tr>
+          <td>Optional Accessibility automation</td>
+          <td>On-screen UI reads and configured taps (e.g. Go Online/Offline or decline) <strong>only if you enable</strong> them; separate prominent disclosure</td>
+        </tr>
+        <tr>
+          <td>Hardware / in-car display pairing</td>
+          <td>Device identifiers or local network / BLE data needed to talk to a display you own</td>
+        </tr>
+        <tr>
+          <td>Optional GigForward account / support portal</td>
+          <td>Contact or account details if we add sign-in beyond Play</td>
+        </tr>
+        <tr>
+          <td>Delivery / additional gig apps</td>
+          <td>Notification (and later optional) data from those apps if you opt in</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>We will <strong>not</strong> treat this “future” table as permission to collect those categories today on the free tier.</p>
+
+    <h3>E. Subscriptions and GigForward Pro (Play Billing)</h3>
+    <p>We plan to offer a paid subscription (<strong>GigForward Pro</strong>) through <strong>Google Play Billing</strong>.</p>
+    <p><strong>What Pro unlocks (product intent):</strong> Maps-assisted <strong>offer filtering</strong>—using Google Maps distance/route estimates (for example deadhead from your last dropoff or current context to pickup, and related trip/pickup/destination gates) together with your floors and rules—so TAKE/SKIP guidance is based on more than notification text alone. Free / ad-supported use remains available with notification-based scoring and ads.</p>
+    <p><strong>What we (and Google) process for subscriptions:</strong></p>
+    <ul>
+      <li><strong>Purchase and entitlement data</strong> from Google Play (for example purchase tokens, product/subscription ids, expiry / auto-renew status, and Play’s opaque user purchase identity). We use this to unlock Pro features and restore purchases.</li>
+      <li><strong>We do not receive or store your full payment card number.</strong> Card and checkout data are processed by <strong>Google</strong> under the <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments Privacy Notice</a> (or successor).</li>
+      <li><strong>Maps queries while Pro (or Maps) is active:</strong> pickup/dropoff/last-destination strings derived from notifications or settings may be sent to Google Maps APIs to compute filter inputs. Results are used on-device for scoring/guidance.</li>
+      <li><strong>Ads:</strong> Pro may reduce or remove AdMob; if ads remain on any surface, §1.B still applies.</li>
+    </ul>
+    <p>Managing, canceling, or refunding a subscription is handled primarily through <strong>Google Play</strong> subscription settings. Contact us for Pro feature support using §12.</p>
+
+    <h3>F. Information from communications</h3>
+    <p>If you email or otherwise contact us, we receive whatever you choose to send (for example your email address and message content) so we can respond.</p>
+
+    <h2>2. How We Use Information</h2>
+    <p>We use information described above to:</p>
+    <ul>
+      <li>Operate and improve GigForward Driver (scoring, guidance notifications, settings, stability)</li>
+      <li>Remember your preferences and session state on your device</li>
+      <li>Provide notification-based and, for <strong>Pro</strong>, Maps-based offer filtering</li>
+      <li>Verify subscription / entitlement status via Google Play</li>
+      <li>Show ads on free (or other ad-supported) surfaces and honor advertising consent where required</li>
+      <li>Respond to support requests you send us</li>
+      <li>Protect the security and integrity of the Services and comply with law</li>
+    </ul>
+    <p>We do <strong>not</strong> sell your personal information, and we do <strong>not</strong> share notification contents with data brokers for money.</p>
+
+    <h2>3. When We Disclose Information</h2>
+    <p>We disclose information only in these situations:</p>
+    <ul>
+      <li><strong>At your direction.</strong> For example, when you use Share to export a log or lab file.</li>
+      <li><strong>Service providers / platforms necessary for a feature you use.</strong> Notably <strong>Google</strong> (Play Billing / Play services; Maps APIs when Pro or Maps features are on; AdMob / UMP on ad-supported tiers). Those parties process data under their own terms.</li>
+      <li><strong>Legal and safety.</strong> If we believe disclosure is required by law, court order, or to protect rights, safety, or security.</li>
+      <li><strong>Business transfers.</strong> If we are involved in a merger, acquisition, or asset sale, information may transfer as part of that transaction, subject to this Policy or a successor policy.</li>
+      <li><strong>Aggregated or de-identified data.</strong> We may use or share statistics that do not reasonably identify you (for example rough install or feature usage counts), if we later add aggregate analytics.</li>
+    </ul>
+    <p>We do <strong>not</strong> post your offer stream to the public or sell offer feeds to third parties in the current MVP.</p>
+
+    <h2>4. Your Choices</h2>
+    <ul>
+      <li><strong>Notification access.</strong> You can revoke GigForward’s notification access in Android settings. Core scoring/guidance will stop working.</li>
+      <li><strong>Location.</strong> You can deny or revoke location permission; optional distance features may be limited.</li>
+      <li><strong>Ads / consent.</strong> Where UMP or system settings apply, you can manage consent or ad personalization consistent with Google and platform controls.</li>
+      <li><strong>Maps.</strong> On Pro (or if a Maps key is configured), you can disable Maps-assisted filtering in settings where offered; without Maps, scoring falls back to notification-only inputs.</li>
+      <li><strong>Subscriptions.</strong> Manage or cancel <strong>GigForward Pro</strong> in Google Play → Subscriptions. Refunds follow Google Play policy.</li>
+      <li><strong>Logs.</strong> You can clear Alpha logs in the app (where offered) or clear app storage / uninstall.</li>
+      <li><strong>Uninstall.</strong> Uninstalling GigForward removes the app’s local data on that device (subject to normal Android backup behavior). Cancel Pro separately in Play if you do not want renewals.</li>
+    </ul>
+    <p>Because the free MVP does not create a GigForward cloud account, there is generally <strong>no online account to delete</strong> beyond Play purchase records held by Google. To remove local data: clear storage and/or uninstall. For requests about information you emailed us, contact us using the details below.</p>
+
+    <h2>5. Third-Party Services</h2>
+    <p>The Services interact with third-party apps and platforms you choose to use (for example Uber Driver, Lyft Driver, Google Maps, Google Play, and ad partners). Those products have their own privacy policies. GigForward does not control Uber, Lyft, or Google.</p>
+    <p>Links or references to third parties are for interoperability, not an endorsement.</p>
+
+    <h2>6. Children’s Privacy</h2>
+    <p>The Services are intended for licensed adult drivers. They are <strong>not</strong> directed to children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided us information, contact us and we will take appropriate steps to delete it.</p>
+
+    <h2>7. Data Security</h2>
+    <p>We use reasonable technical and organizational measures appropriate to a mobile app that keeps most processing on-device (for example app-private storage and HTTPS for network calls). No method of transmission or storage is completely secure. We cannot guarantee absolute security.</p>
+
+    <h2>8. Data Retention</h2>
+    <ul>
+      <li><strong>On-device settings, logs, and analytics files</strong> remain until you clear them, reset the app, or uninstall (or until the app rotates/limits files as implemented).</li>
+      <li><strong>Support emails</strong> we receive may be retained as long as needed to respond and for ordinary business records.</li>
+      <li><strong>Google / AdMob</strong> retention is controlled by those parties under their policies.</li>
+    </ul>
+
+    <h2>9. International Users</h2>
+    <p>The Services may be operated from the United States. If you use them from another country, information processed by Google or other providers may be handled in the United States or other countries with different data-protection laws.</p>
+
+    <h2>10. Your California Privacy Rights (summary)</h2>
+    <p>If you are a California resident, you may have rights under California law to know, delete, or correct certain personal information, and to opt out of “sale” or “sharing” for cross-context behavioral advertising as those terms are defined by law.</p>
+    <p><strong>Sale:</strong> We do not sell personal information for money. Advertising SDKs (AdMob) may involve “sharing” or targeted advertising under California law; use the in-app / Google consent and device controls where available, or contact us.</p>
+    <p>To make a request, email <strong>[PRIVACY CONTACT EMAIL]</strong> with “California Privacy Request” in the subject line. We will verify and respond as required by law. You may designate an authorized agent as permitted by statute.</p>
+
+    <h2>11. Changes to This Policy</h2>
+    <p>We may update this Policy from time to time. We will post the revised Policy with a new “Last Updated” date and, for material changes, provide additional notice in the app or by other reasonable means when appropriate. Continued use of the Services after an update becomes effective means you acknowledge the revised Policy.</p>
+
+    <h2>12. How to Contact Us</h2>
+    <p>Questions about this Policy or GigForward’s privacy practices:</p>
+    <ul>
+      <li>Email: <strong>[PRIVACY CONTACT EMAIL]</strong></li>
+      <li>Postal: <strong>[LEGAL ENTITY NAME], [ADDRESS]</strong></li>
+      <li>App: GigForward Driver (package / listing name as published on Google Play)</li>
+    </ul>
+
+    <hr />
+    <p class="meta"><a href="../">Home</a></p>
+  </main>
+</body>
+</html>
